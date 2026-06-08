@@ -1,0 +1,6 @@
+{
+  "name": "Kalkulator",
+  "description": "A beautiful, premium, and powerful calculator app with visual history and scientific support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
